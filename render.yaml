@@ -1,0 +1,16 @@
+# Blueprint do Render — deploy como Static Site (plano free, sem hibernação).
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: mentor3d-landing
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+    envVars:
+      - key: NEXT_PUBLIC_SITE_URL
+        # Troque pela URL final do serviço (ou domínio próprio) após o 1º deploy.
+        value: https://mentor3d-landing.onrender.com
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
