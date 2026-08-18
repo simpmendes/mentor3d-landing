@@ -12,14 +12,14 @@
 //    (⋮ → "Gerar link preenchido automaticamente") e cole abaixo.
 
 export const googleForm = {
-  formId: "COLE_AQUI_O_FORM_ID",
+  formId: "1FAIpQLSdNZTKkkKvk119q3yviDOrMA1z7RX5btanEEFSkCrSpcRCOeg",
   entries: {
-    nome: "entry.1111111111",
-    email: "entry.2222222222",
-    telefone: "entry.3333333333",
-    tecnologia: "entry.4444444444",
-    cidade: "entry.5555555555",
-    sugestao: "entry.6666666666",
+    nome: "entry.681959480",
+    email: "entry.1009816679",
+    telefone: "entry.433855355",
+    tecnologia: "entry.1799829271",
+    cidade: "entry.903369504",
+    sugestao: "entry.274536710",
   },
 } as const;
 
