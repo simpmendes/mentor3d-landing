@@ -32,7 +32,13 @@ indexação no Google.
 6. **Deploy:** `render.yaml` (Blueprint) com static site; README em pt-BR com passo a
    passo do Google Form (obter `entry.*` IDs) e do deploy no Render via GitHub.
 
+## Contador de inscritos (adicionado em 2026-08-18)
+
+Contagem real de respostas do Google Form via Google Apps Script (`doGet` devolve
+`{count}`), buscada no cliente por `components/InscritosCounter.tsx`. Só aparece a
+partir de `site.counter.minimo` (20) inscritos; sem endpoint ou em falha, nada é
+exibido — nenhum número fictício.
+
 ## Fora de escopo
 
 - Backend próprio, database, autenticação, painel admin.
-- Contador de inscritos dinâmico (fica como constante editável em `lib/site.ts`).

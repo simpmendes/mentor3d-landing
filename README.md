@@ -46,6 +46,37 @@ criar o form uma única vez e colar os IDs em [lib/google-form.ts](lib/google-fo
 > Enquanto o `formId` não for configurado, o formulário mostra a tela de sucesso mas
 > apenas registra um aviso no console — nada é enviado.
 
+## 1.1) Contador de inscritos (real, aparece a partir de 20)
+
+O hero mostra "X inscritos até agora" com a contagem **real** de respostas do Google
+Form — mas só quando houver **20 ou mais** (regra em `site.counter.minimo`). Abaixo
+disso, nada aparece. Para ligar:
+
+1. Abra seu formulário no [Google Forms](https://forms.google.com) (modo edição) →
+   menu **⋮ → Editor de script** (abre o Apps Script já vinculado ao form).
+2. Apague o conteúdo e cole:
+
+   ```js
+   function doGet() {
+     const count = FormApp.getActiveForm().getResponses().length;
+     return ContentService.createTextOutput(
+       JSON.stringify({ count: count })
+     ).setMimeType(ContentService.MimeType.JSON);
+   }
+   ```
+
+3. Clique em **Implantar → Nova implantação → ⚙️ App da Web**:
+   - **Executar como:** Eu
+   - **Quem pode acessar:** Qualquer pessoa
+   - Autorize quando o Google pedir e copie a **URL do app da Web** (termina em `/exec`).
+4. Cole essa URL em `counter.endpoint` no [lib/site.ts](lib/site.ts) e faça novo
+   build/deploy.
+
+Teste rápido: abra a URL `/exec` no navegador — deve responder `{"count":N}`.
+
+> Se editar o script depois, é preciso **Implantar → Gerenciar implantações → editar →
+> Nova versão** para a URL refletir a mudança.
+
 ## 2) Publicar no Render (plano free)
 
 1. Crie um repositório no GitHub e envie este projeto:

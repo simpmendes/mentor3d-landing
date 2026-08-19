@@ -10,8 +10,14 @@ export const site = {
   email: "mentor3dhub@gmail.com",
   phone: "(11) 94745-0256",
   logoUrl: "https://cdn.awsli.com.br/3003/3003001/logo/logotipo-lzzy2621i0.png",
-  // Contador exibido no hero ("X inscritos até agora").
-  inscritos: 342,
+  // Contador real de inscritos no hero ("X inscritos até agora").
+  // `endpoint` é a URL /exec do Google Apps Script vinculado ao seu Google Form
+  // (passo a passo no README, seção "Contador de inscritos"). Enquanto vazio,
+  // ou enquanto a contagem for menor que `minimo`, nada é exibido.
+  counter: {
+    endpoint: "",
+    minimo: 20,
+  },
   keywords: [
     "impressão 3D",
     "serviço de impressão 3D",

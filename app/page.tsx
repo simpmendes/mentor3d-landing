@@ -1,5 +1,6 @@
 import { site } from "@/lib/site";
 import { LeadForm } from "@/components/LeadForm";
+import { InscritosCounter } from "@/components/InscritosCounter";
 
 export default function Home() {
   return (
@@ -52,9 +53,7 @@ export default function Home() {
             <a href="#lista" className="btn-primary">
               Registrar interesse
             </a>
-            <span className="hero-count">
-              {site.inscritos} inscritos até agora
-            </span>
+            <InscritosCounter />
           </div>
         </div>
       </header>
