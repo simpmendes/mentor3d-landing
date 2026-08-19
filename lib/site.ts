@@ -15,7 +15,8 @@ export const site = {
   // (passo a passo no README, seção "Contador de inscritos"). Enquanto vazio,
   // ou enquanto a contagem for menor que `minimo`, nada é exibido.
   counter: {
-    endpoint: "",
+    endpoint:
+      "https://script.google.com/macros/s/AKfycbyymeBNEKKI6Lmlt3Eb67nnk-829xbADfxo8pQ7h356qNLy7q4txH0kPvTDLMB4M2vlTA/exec",
     minimo: 20,
   },
   keywords: [
