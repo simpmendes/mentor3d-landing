@@ -6,7 +6,7 @@ export const site = {
   description:
     "Marketplace de impressão 3D com estúdios homologados: cotações de FDM, SLA e SLS com pagamento retido até o aceite da peça. Entre na lista de acesso antecipado.",
   // Troque pela URL final do Render (ex.: https://mentor3d.onrender.com) ou domínio próprio.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mentor3d.onrender.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mentor3d-landing.onrender.com",
   email: "mentor3dhub@gmail.com",
   phone: "(11) 94745-0256",
   logoUrl: "https://cdn.awsli.com.br/3003/3003001/logo/logotipo-lzzy2621i0.png",
